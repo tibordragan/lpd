@@ -1,0 +1,163 @@
+[
+  {
+    "title": "Parafa tetős tégelyes gyertya",
+    "img": "images/jar-cork.webp",
+    "desc": "Parafa tetővel készült tégelyes gyertya.",
+    "prices": "250 g – 7 000 Ft",
+    "category": "Tégelyes gyertyák",
+    "slug": "parafa-tetos-tegelyes-gyertya"
+  },
+  {
+    "title": "Tégelyes gyertya",
+    "img": "images/jar.webp",
+    "desc": "Kézzel készített tégelyes gyertya.",
+    "prices": "100 g – 3 500 Ft · 200 g – 5 000 Ft",
+    "category": "Tégelyes gyertyák",
+    "slug": "tegelyes-gyertya"
+  },
+  {
+    "title": "Nagy fatál",
+    "img": "images/wood-bowl-large.webp",
+    "desc": "Fatálas gyertya, természetes fa tálban.",
+    "prices": "35–45 cm átmérő – 20 000 Ft",
+    "category": "Fatálas gyertyák",
+    "slug": "nagy-fatal"
+  },
+  {
+    "title": "Kis fatál",
+    "img": "images/wood-bowl-small.webp",
+    "desc": "Kisebb méretű fatálas gyertya.",
+    "prices": "30–35 cm átmérő – 15 000 Ft",
+    "category": "Fatálas gyertyák",
+    "slug": "kis-fatal"
+  },
+  {
+    "title": "Egyedi álló gyertya",
+    "img": "images/pillar-candles.webp",
+    "desc": "Növényi részletekkel díszített egyedi álló gyertya.",
+    "prices": "4 000 Ft",
+    "category": "Egyedi gyertyák",
+    "slug": "egyedi-allo-gyertya"
+  },
+  {
+    "title": "Egyedi fújt üveg gyertya – kicsi",
+    "img": "images/glass-small.webp",
+    "desc": "Egyedi, fújt üvegben készült gyertya.",
+    "prices": "Kicsi – 11 000 Ft",
+    "category": "Egyedi gyertyák",
+    "slug": "egyedi-fujt-uveg-gyertya-kicsi"
+  },
+  {
+    "title": "Egyedi fújt üveg gyertya – nagy",
+    "img": "images/glass-large.webp",
+    "desc": "Nagy méretű, egyedi fújt üveg gyertya.",
+    "prices": "Nagy – 15 000 Ft",
+    "category": "Egyedi gyertyák",
+    "slug": "egyedi-fujt-uveg-gyertya-nagy"
+  },
+  {
+    "title": "Színes üveges gyertya",
+    "img": "images/glass-green.webp",
+    "desc": "Színes üvegben készült egyedi gyertya.",
+    "prices": "Kicsi – 11 000 Ft · Nagy – 15 000 Ft",
+    "category": "Egyedi gyertyák",
+    "slug": "szines-uveges-gyertya"
+  },
+  {
+    "title": "Illatviasz",
+    "img": "images/wax-melts.webp",
+    "desc": "Illatviasz otthonod illatosításához.",
+    "prices": "2 000 Ft",
+    "category": "Illatosítók",
+    "slug": "illatviasz"
+  },
+  {
+    "title": "Szobaillatosító pálcás diffúzor",
+    "img": "images/reed-diffuser.webp",
+    "desc": "Pálcás diffúzor.",
+    "prices": "6 000 Ft",
+    "category": "Illatosítók",
+    "slug": "szobaillatosito-palcas-diffuzor"
+  },
+  {
+    "title": "Szobaillatosító virág diffúzor",
+    "img": "images/flower-diffuser.webp",
+    "desc": "Virág formájú diffúzor.",
+    "prices": "6 500 Ft",
+    "category": "Illatosítók",
+    "slug": "szobaillatosito-virag-diffuzor"
+  },
+  {
+    "title": "Szoba- és textil illatosító spray",
+    "img": "images/room-spray.webp",
+    "desc": "Szoba- és textil illatosító spray.",
+    "prices": "3 500 Ft",
+    "category": "Illatosítók",
+    "slug": "szoba-es-textil-illatosito-spray"
+  },
+  {
+    "title": "Vegyes szárazvirág koszorú",
+    "img": "images/wreath-dried.webp",
+    "desc": "Vegyes szárazvirágokból készült koszorú.",
+    "prices": "13 500 Ft",
+    "category": "Koszorúk",
+    "slug": "vegyes-szarazvirag-koszoru"
+  },
+  {
+    "title": "Pamut koszorú",
+    "img": "images/wreath-cotton.webp",
+    "desc": "Természetes pamutból készült koszorú.",
+    "prices": "10 500 Ft",
+    "category": "Koszorúk",
+    "slug": "pamut-koszoru"
+  },
+  {
+    "title": "Iringó koszorú",
+    "img": "images/wreath-thistle.webp",
+    "desc": "Iringóból készült természetes koszorú.",
+    "prices": "10 500 Ft",
+    "category": "Koszorúk",
+    "slug": "iringo-koszoru"
+  },
+  {
+    "title": "Ajándékcsomag 1.",
+    "img": "images/gift-1.webp",
+    "desc": "Tartalma: 3 tégelyes kicsi gyertya, 1 illatosító spray, 2 illatviasz.",
+    "prices": "15 000 Ft",
+    "category": "Ajándékcsomagok",
+    "slug": "ajandekcsomag-1"
+  },
+  {
+    "title": "Ajándékcsomag 2.",
+    "img": "images/gift-2.webp",
+    "desc": "Tartalma: 1 tégelyes kicsi gyertya, 1 illatosító spray, 2 illatviasz.",
+    "prices": "9 500 Ft",
+    "category": "Ajándékcsomagok",
+    "slug": "ajandekcsomag-2"
+  },
+  {
+    "title": "Ajándékcsomag 3.",
+    "img": "images/gift-3.webp",
+    "desc": "Tartalma: 1 konfetti üveges nagy gyertya, 1 illatosító spray, 2 illatviasz.",
+    "prices": "12 500 Ft",
+    "category": "Ajándékcsomagok",
+    "slug": "ajandekcsomag-3"
+  },
+  {
+    "title": "Ajándékcsomag 4.",
+    "img": "images/gift-4.webp",
+    "desc": "Tartalma: 4 tégelyes kicsi gyertya.",
+    "prices": "12 000 Ft",
+    "category": "Ajándékcsomagok",
+    "slug": "ajandekcsomag-4"
+  },
+  {
+    "title": "Homokviasz 300 g",
+    "img": "images/sand-wax.webp",
+    "desc": "Homokviasz fatállal vagy önmagában. A katalógus két árkialakítást tüntet fel.",
+    "prices": "Fatállal – 9 500 Ft · Csak viasz – 3 500 Ft",
+    "category": "Homokviasz",
+    "slug": "homokviasz-300-g",
+    "extra": "Színek: Warm Honey · Latte Beige"
+  }
+]
